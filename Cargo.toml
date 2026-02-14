@@ -1,0 +1,11 @@
+[package]
+name = "simplescript"
+version = "0.1.0"
+edition = "2021"
+description = "A simple scripting language that compiles to Rust"
+
+[[bin]]
+name = "ssc"
+path = "src/main.rs"
+
+[dependencies]
